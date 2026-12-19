@@ -2,6 +2,8 @@
 <!-- 现代 libxposed 模块：不要在 manifest 里写任何 xposed* meta-data / xposedminversion -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="false"
         android:description="@string/app_desc"

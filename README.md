@@ -2,6 +2,8 @@
 
 **只关掉 Android「72 小时强认证」计时器的 LSPosed 模块。**
 
+当前版本：1.0.2 / versionCode 3（App 页面显示版本号，内置检查更新、源码/博客/更多应用和 LSPosed 管理器入口）。
+
 三星 One UI 8 实测适配；同时兼容 AOSP 的参数顺序。适用于 Android 11+（API 31+，取决于 LSPosed）。
 
 ## 它做什么

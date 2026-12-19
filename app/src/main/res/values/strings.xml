@@ -2,5 +2,18 @@
 <resources>
     <string name="app_name">72h 计时器关闭</string>
     <string name="app_desc">禁用 Android/One UI 的 72 小时强认证计时器（只在 system_server 内拦截 LockSettingsStrongAuth.rescheduleStrongAuthTimeoutAlarm）</string>
-    <string name="main_text">72h 计时器关闭（TimerOff）\n\n作用：拦截 system_server 中 LockSettingsStrongAuth.rescheduleStrongAuthTimeoutAlarm，不再调度「72 小时不用密码 → 只能输密码」的强认证闹钟。\n\n本 App 没有界面开关，也没有任何权限。启用 / 停用完全交给 LSPosed 管理器：\n\n1. 打开 LSPosed 管理器 → 模块 → 勾选「72h 计时器关闭」。\n2. 作用域固定为「系统框架」（scope.list = system）。\n3. 重启手机（或重启 system_server）后生效。\n4. 生效后可在 LSPosed 日志里过滤 tag「TimerOff」查看：hook installed / blocked。\n\n停用：在 LSPosed 管理器取消勾选本模块并重启，即完全恢复系统原生行为。\n\n注意：重启后首次解锁仍需要密码、锁屏超时、指纹变更后的强认证等其它路径不受影响，只取消了 72 小时超时这一条。</string>
+    <string name="version_fmt">v%1$s · build %2$d</string>
+    <string name="main_intro">TimerOff 是一个 LSPosed 模块，只做一件事：在 system_server 中拦截 LockSettingsStrongAuth.rescheduleStrongAuthTimeoutAlarm，让系统不再调度「72 小时不用密码 → 只能输密码」的强认证闹钟。</string>
+    <string name="main_howto">本 App 没有界面开关，也没有任何 hook 逻辑。启用 / 停用完全交给 LSPosed 管理器：\n\n1. 打开 LSPosed 管理器 → 模块 → 勾选「72h 计时器关闭」。\n2. 作用域固定为「系统框架」（scope.list = system）。\n3. 重启手机后生效。\n4. 在 LSPosed 日志里过滤 tag「TimerOff」可看到 hook installed / blocked。\n\n停用：取消勾选模块并重启，即恢复系统原生行为。</string>
+    <string name="main_warning">注意：首次开机 / 重启后的密码解锁、锁屏超时、指纹变更后的强认证等其它路径不受影响，只取消了 72 小时超时这一条。代价是：只要一直用指纹 / 人脸，就可以无限期不输入主密码，安全性下降。</string>
+    <string name="btn_update">检查更新</string>
+    <string name="btn_source">源码</string>
+    <string name="btn_article">博客说明</string>
+    <string name="btn_more">更多应用</string>
+    <string name="btn_lsposed">打开 LSPosed</string>
+    <string name="update_latest">已是最新</string>
+    <string name="update_fail">检查更新失败</string>
+    <string name="update_new_title">有新版本 %1$s</string>
+    <string name="update_download">下载</string>
+    <string name="toast_no_lsposed">没找到 LSPosed 管理器</string>
 </resources>
